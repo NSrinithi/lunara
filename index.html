@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+        }
+    </style>
+    <!-- offer -->
+    <section class="bg-amber-950">
+        <marquee behavior="scroll" direction="left" scrollamount="6" class="text-white text-center p-3">
+            🔥Buy 2 Get 2 Free on all orders | 🚚Free shipping on orders above 999/- | ✨New Arrivals Available Now |
+            💳Secure Payments
+        </marquee>
+
+    </section>
+
+    <!-- navbar -->
+    <section class="flex justify-between items-center bg-white sticky top-0 z-10 px-5 py-3">
+        <div class="flex flex-col">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-['Playfair_Display']">LUNARA</h2>
+            <p class="text-xs md:font-medium">Designed to be remembered</p>
+        </div>
+        <div class="flex justify-center items-center gap-7 cursor-pointer hidden md:flex">
+            <a href="index.html"
+                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Home</a>
+            <a href="#new_arrivals"
+                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">New
+                Arrivals</a>
+            <a href="#most_wanted"
+                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Most
+                Wanted</a>
+            <a href="collections.html"
+                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Collections</a>
+            <a href="contact.html"
+                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Contact</a>
+        </div>
+        <!-- <div class="border-2 border-black p-2 rounded-3xl w-96 flex justify-between items-center">
+            <input type="text" name="" id="" placeholder="Search..." class="focus:outline-none">
+            <i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i>
+        </div> -->
+        <div class="flex justify-center items-center gap-5 cursor-pointer">
+            <i class="fa-regular fa-heart" style="color: rgb(0, 0, 0);"></i>
+            <i class="fa-solid fa-circle-user" style="color: rgb(0, 0, 0);"></i>
+            <div class="relative">
+                <img src="./images/shopping-bag.png" alt="" class="w-5">
+                <p class="absolute -top-4 -right-2 rounded-full" id="count"></p>
+            </div>
+        </div>
+        <div class="md:hidden cursor-pointer" id="menuBar">
+            <i class="fa-solid fa-bars" style="color: rgb(0, 0, 0);"></i>
+        </div>
+    </section>
+    <div id="menuBar_nav" class="flex flex-col hidden">
+        <a href="index.html" class="hover:bg-[#cfcfcf] p-2">Home</a>
+        <a href="#new_arrivals" class="hover:bg-[#cfcfcf] p-2">New Arrivals</a>
+        <a href="#most_wanted" class="hover:bg-[#cfcfcf] p-2">Most Wanted</a>
+        <a href="collections.html" class="hover:bg-[#cfcfcf] p-2">Collections</a>
+        <a href="contact.html" class="hover:bg-[#cfcfcf] p-2">Contact</a>
+    </div>
+
+
+    <!-- main post -->
+    <section class="relative h-[600px]">
+        <img src="./images/7a547ff8-3570-4eef-9f7d-97557b16876e.png" alt="" class="w-full h-[600px] object-cover">
+        <div class="absolute inset-0 flex items-center p-5">
+            <div class="flex flex-col gap-5">
+                <p class="font-['Playfair_Display'] text-amber-950 text-xl">NEW COLLECTION</p>
+                <p class=" text-4xl md:text-6xl lg:text-7xl">Style That Speaks <br> Before You Do.</p>
+                <div class="">
+                    <p>Timeless design,Premium quality</p>
+                    <p>Made for every version of you</p>
+                </div>
+                <div class="flex justify-start items-center gap-5">
+                    <a href="collections.html">
+                        <button
+                            class="bg-amber-950 border-2 border-amber-950 text-white p-3 rounded-xs hover:bg-black transition-all duration-300">
+                            Shop Now
+                        </button>
+                    </a>
+                    <a href="collections.html">
+                        <button
+                            class="bg-transparent border-amber-950 border-2 text-amber-950 p-3 rounded-xs hover:text-black transition-all duration-300">Explore
+                            Collections</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- yyy us -->
+    <section class="bg-[#f8f5f2] border-y border-gray-200">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-10 py-5 cursor-pointer">
+
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-truck-fast text-amber-900"></i>
+            <span>Free Shipping</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-arrow-rotate-left text-amber-900"></i>
+            <span>7-Day Returns</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-gem text-amber-900"></i>
+            <span>Premium Quality</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-lock text-amber-900"></i>
+            <span>Secure Payments</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-headset text-amber-900"></i>
+            <span>24/7 Support</span>
+        </div>
+
+    </div>
+</section>
+
+    <!-- new arrivals -->
+    <section class="flex flex-col gap-5 p-5" id="new_arrivals">
+        <div class="flex justify-between items-center">
+            <div>
+                <h1 class="text-xl md:text-2xl font-bold">New Arrivals</h1>
+                <p>Curated for effortless elegance.</p>
+            </div>
+            <a href="collections.html" class="underline underline-offset-4">View More</a>
+        </div>
+        <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat2.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute top-2 left-2 bg-white p-2 cursor-pointer">New</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Verona Wrap Maxi Dress</p>
+                        <p><span class="font-bold">₹1039</span> <span class="line-through">1999</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+            </div>
+
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat3.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute bottom-2 right-2 bg-black text-white p-2 cursor-pointer">Best Seller</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Azure Breeze Co-Ord Set</p>
+                        <p><span class="font-bold">₹2899</span> <span class="line-through">₹3699</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+            </div>
+
+
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat4.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute bottom-2 left-2 bg-red-700 text-white p-2 cursor-pointer">Limited</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Noir Sculpt Leggings</p>
+                        <p><span class="font-bold">₹1299</span> <span class="line-through">₹1799</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+
+            </div>
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/max1.jpg" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute top-2 left-2 bg-white p-2 cursor-pointer">New</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Indigo Muse Midi Dress</p>
+                        <p><span class="font-bold">₹2299</span> <span class="line-through">₹2999</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+
+                </div>
+
+            </div>
+        </section>
+    </section>
+
+
+
+    <!-- collections -->
+    <section class="flex flex-col md:flex-row justify-center items-center bg-amber-950 w-[90%] min-h-[550px] mx-auto my-20">
+        <div class="p-10 flex-1 text-white flex flex-col gap-10">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold font-['Playfair_Display']">Timeless Pieces. Modern Confidence.</h1>
+            <p>Every piece is thoughtfully crafted
+                to blend timeless elegance with
+                modern comfort.</p>
+            <a href="collections.html"><button
+                    class="border-2 border-white p-2 hover:bg-white hover:text-amber-950 w-[100%]">Explore
+                    Collections</button></a>
+        </div>
+        <div class="flex-1 overflow-hidden p-5">
+            <img src="./images/ChatGPT Image Jul 11, 2026, 10_46_25 PM.png" class="w-full h-96 object-cover md:h-full">
+        </div>
+    </section>
+
+
+
+    <!-- most wanted -->
+    <section class="flex flex-col gap-5 p-5" id="most_wanted">
+        <div class="flex justify-between items-center">
+            <div>
+                <h1 class="text-xl md:text-2xl font-bold">Most Wanted</h1>
+                <p>Loved by everyone, made for you.</p>
+            </div>
+            <a href="collections.html" class="underline underline-offset-4">View More</a>
+        </div>
+        <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat6.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute bottom-2 right-2 bg-black text-white p-2 cursor-pointer">Best Seller</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Classic Blue Denim</p>
+                        <p><span class="font-bold">₹2499</span> <span class="line-through">₹2699</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+            </div>
+
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat7.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute bottom-2 right-2 bg-black text-white p-2 cursor-pointer">Best Seller</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">White Wrap</p>
+                        <p><span class="font-bold">₹599</span> <span class="line-through">₹799</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+            </div>
+
+
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/chat4.png" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute bottom-2 left-2 bg-red-700 text-white p-2 cursor-pointer">Limited</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Noir Sculpt Leggings</p>
+                        <p><span class="font-bold">₹1,299</span> <span class="line-through">₹1,799</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+                </div>
+
+            </div>
+
+            <div class="w-full border-2 rounded-xl bg-white">
+                <div class="relative overflow-hidden">
+                    <img src="./images/max1.jpg" alt=""
+                        class="w-full rounded-xl object-cover transition-transform duration-500 hover:scale-110">
+                    <p class="absolute top-2 left-2 bg-white p-2 cursor-pointer">New</p>
+                    <div class="heart absolute top-2 right-2 bg-white p-2 rounded-4xl cursor-pointer">
+                        <img src="./images/heart.png" alt="" class="heart-img w-4 h-4">
+                    </div>
+                </div>
+                <div class="p-2 flex justify-between items-center">
+                    <div>
+                        <p class="">Indigo Muse Midi Dress</p>
+                        <p><span class="font-bold">₹2,299</span> <span class="line-through">₹2,999</span></p>
+                    </div>
+                    <button class="add-btn p-2 bg-black text-white">Add</button>
+
+                </div>
+
+            </div>
+        </section>
+    </section>
+
+
+
+    <!-- newsletter -->
+    <section class="bg-[#e3d2c3] flex flex-col justify-center items-center gap-5 w-full h-[500px] p-3">
+        <h1 class="text-3xl md:text-6xl font-bold">Join the Lunara Club</h1>
+        <p class="text-center">Get early access to drops, exclusive discounts, and style tips straight to your inbox.</p>
+        <div class="flex justify-between border-2 border-black w-[60%]">
+            <input type="email" name="" id="" class="focus:outline-none w-72 p-3 placeholder:text-black"
+                placeholder="Enter your email"><button class="bg-black p-3 text-white">Subscribe</button>
+        </div>
+    </section>
+
+
+
+    <!-- footers -->
+    <footer class="bg-amber-950 text-white">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 p-20">
+            <div class="flex flex-col justify-start">
+                <h1 class="text-3xl font-bold font-['Playfair_Display'] mb-3">Lunara</h1>
+                <p class="mb-3">Premium streetwear for those who set the trends<br>rather than follow them. Quality you
+                    can feel.</p>
+                <div class="flex  justify-start items-center gap-5 cursor-pointer">
+                    <i class="fa-brands fa-facebook" style="color: rgb(255, 255, 255);"></i>
+                    <i class="fa-brands fa-instagram" style="color: rgb(255, 255, 255);"></i>
+                    <i class="fa-brands fa-x-twitter" style="color: rgb(255, 255, 255);"></i>
+                    <i class="fa-brands fa-youtube" style="color: rgb(255, 255, 255);"></i>
+                </div>
+            </div>
+            <div class="flex justify-around gap-10">
+                <div class="flex flex-col justify-start">
+                    <h1 class="text-xl font-bold mb-3">Quick Links</h1>
+                    <a href="index.html">Home</a>
+                    <a href="#new-arrivals">New Arrivals</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="#most-wanted">Most Wanted</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="flex flex-col justify-start">
+                    <h1 class="text-xl font-bold mb-3">Customer Service</h1>
+                    <a href="">FQAs</a>
+                    <a href="">Privacy</a>
+                    <a href="">Sizing guide</a>
+                    <a href="">Track Your Order</a>
+                    <a href="">Customer Care</a>
+                </div>
+                <div class="flex flex-col justify-start">
+                    <h1 class="text-xl font-bold mb-3">Company</h1>
+                    <a href="">About Us</a>
+                    <a href="">Career Path</a>
+                    <a href="">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-between items-center p-5">
+            <div class="flex flex-col gap-3 p-5">
+                <p>© 2026 Lunara. All rights reserved.</p>
+                <p>Designed with ❤️ for timeless fashion.</p>
+            </div>
+            <div class="flex gap-2 hidden sm:flex">
+                <p>Secure Payments
+                <p>Visa</p>
+                <p>Mastercard</p>
+                <p>UPI</p>
+                <p>PayPal</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
