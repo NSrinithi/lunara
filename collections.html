@@ -42,47 +42,49 @@
     </section>
 
     <!-- navbar -->
-    <section class="flex justify-between items-center bg-white sticky top-0 z-10 px-5 py-3">
-        <div class="flex flex-col">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-['Playfair_Display']">LUNARA</h2>
-            <p class="text-xs md:font-medium">Designed to be remembered</p>
-        </div>
-        <div class="flex justify-center items-center gap-7 cursor-pointer hidden md:flex">
-            <a href="index.html"
-                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Home</a>
-            <a href="#new_arrivals"
-                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">New
-                Arrivals</a>
-            <a href="#most_wanted"
-                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Most
-                Wanted</a>
-            <a href="collections.html"
-                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Collections</a>
-            <a href="contact.html"
-                class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Contact</a>
-        </div>
-        <!-- <div class="border-2 border-black p-2 rounded-3xl w-96 flex justify-between items-center">
+    <div class="sticky top-0 z-50">
+        <section class="flex justify-between items-center bg-white sticky top-0 z-10 px-5 py-3">
+            <div class="flex flex-col">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-['Playfair_Display']">LUNARA</h2>
+                <p class="text-xs md:font-medium">Designed to be remembered</p>
+            </div>
+            <div class="flex justify-center items-center gap-7 cursor-pointer hidden md:flex">
+                <a href="index.html"
+                    class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Home</a>
+                <a href="#new_arrivals"
+                    class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">New
+                    Arrivals</a>
+                <a href="#most_wanted"
+                    class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Most
+                    Wanted</a>
+                <a href="collections.html"
+                    class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Collections</a>
+                <a href="contact.html"
+                    class="nav-links hover:underline underline-offset-8 transition duration-300 font-semibold">Contact</a>
+            </div>
+            <!-- <div class="border-2 border-black p-2 rounded-3xl w-96 flex justify-between items-center">
             <input type="text" name="" id="" placeholder="Search..." class="focus:outline-none">
             <i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i>
         </div> -->
-        <div class="flex justify-center items-center gap-5 cursor-pointer">
-            <i class="fa-regular fa-heart" style="color: rgb(0, 0, 0);"></i>
-            <i class="fa-solid fa-circle-user" style="color: rgb(0, 0, 0);"></i>
-            <div class="relative">
-                <img src="./images/shopping-bag.png" alt="" class="w-5">
-                <p class="absolute -top-4 -right-2 rounded-full" id="count"></p>
+            <div class="flex justify-center items-center gap-5 cursor-pointer">
+                <i class="fa-regular fa-heart" style="color: rgb(0, 0, 0);"></i>
+                <i class="fa-solid fa-circle-user" style="color: rgb(0, 0, 0);"></i>
+                <div class="relative">
+                    <img src="./images/shopping-bag.png" alt="" class="w-5">
+                    <p class="absolute -top-4 -right-2 rounded-full" id="count"></p>
+                </div>
             </div>
+            <div class="md:hidden cursor-pointer" id="menuBar">
+                <i class="fa-solid fa-bars" style="color: rgb(0, 0, 0);"></i>
+            </div>
+        </section>
+        <div id="menuBar_nav" class="flex flex-col hidden bg-white">
+            <a href="index.html" class="hover:bg-[#cfcfcf] p-2">Home</a>
+            <a href="#new_arrivals" class="hover:bg-[#cfcfcf] p-2">New Arrivals</a>
+            <a href="#most_wanted" class="hover:bg-[#cfcfcf] p-2">Most Wanted</a>
+            <a href="collections.html" class="hover:bg-[#cfcfcf] p-2">Collections</a>
+            <a href="contact.html" class="hover:bg-[#cfcfcf] p-2">Contact</a>
         </div>
-        <div class="md:hidden cursor-pointer" id="menuBar">
-            <i class="fa-solid fa-bars" style="color: rgb(0, 0, 0);"></i>
-        </div>
-    </section>
-    <div id="menuBar_nav" class="flex flex-col hidden">
-        <a href="index.html" class="hover:bg-[#cfcfcf] p-2">Home</a>
-        <a href="#new_arrivals" class="hover:bg-[#cfcfcf] p-2">New Arrivals</a>
-        <a href="#most_wanted" class="hover:bg-[#cfcfcf] p-2">Most Wanted</a>
-        <a href="collections.html" class="hover:bg-[#cfcfcf] p-2">Collections</a>
-        <a href="contact.html" class="hover:bg-[#cfcfcf] p-2">Contact</a>
     </div>
 
     <Section>
