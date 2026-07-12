@@ -49,9 +49,9 @@ if (search) {
     });
 }
 
-const menu_bar=document.getElementById("menuBar");
-const menuBar_nav=document.getElementById("menuBar_nav");
-menu_bar.addEventListener("click",function(){
+const menu_bar = document.getElementById("menuBar");
+const menuBar_nav = document.getElementById("menuBar_nav");
+menu_bar.addEventListener("click", function () {
     menuBar_nav.classList.toggle("hidden");
 })
 
@@ -210,6 +210,58 @@ if (select && container) {
 
 
 
+const slides = [
+  {
+    image: "./images/main.png",
+    highlight: "NEW COLLECTION",
+    title: "Style That Speaks<br>Before You Do.",
+    line1: "Timeless design, Premium quality",
+    line2: "Made for every version of you"
+  },
+  {
+    image: "./images/main2.png",
+    highlight: "CURATED ESSENTIALS",
+    title: "Build a Wardrobe<br>You'll Love.",
+    line1: "Every piece designed to mix, match, and last.",
+    line2: "Elevated basics for every occasion."
+  },
+  {
+    image: "./images/main3.png",
+    highlight: "LIFESTYLE EDIT",
+    title: "Details That Complete<br>Your Style.",
+    line1: "From timeless clothing to everyday essentials,",
+    line2: "discover pieces made to elevate every moment."
+  }
+];
+
+let index = 0;
+
+const mainPost = document.getElementById("main_post");
+const mainHighlight = document.getElementById("main_highlight");
+const mainName = document.getElementById("main_name");
+const mainText = document.getElementById("main_text");
+
+function showSlide() {
+    const slide = slides[index];
+
+    mainPost.src = slide.image;
+    mainHighlight.textContent = slide.highlight;
+    mainName.innerHTML = slide.title;
+
+    // Replace old text instead of appending
+    mainText.innerHTML = `
+        <p>${slide.line1}</p>
+        <p>${slide.line2}</p>
+    `;
+
+    index = (index + 1) % slides.length;
+}
+
+// Show first slide immediately
+showSlide();
+
+// Change every 3 seconds
+setInterval(showSlide, 3000);
 
 
 

@@ -41,6 +41,7 @@
 
     </section>
 
+    <!-- navbar -->
     <div class="sticky top-0 z-50">
         <section class="flex justify-between items-center bg-white sticky top-0 z-10 px-5 py-3">
             <div class="flex flex-col">
@@ -85,20 +86,19 @@
             <a href="contact.html" class="hover:bg-[#cfcfcf] p-2">Contact</a>
         </div>
     </div>
-    <!-- navbar -->
-
 
 
     <!-- main post -->
     <section class="relative h-[600px]">
-        <img src="./images/7a547ff8-3570-4eef-9f7d-97557b16876e.png" alt="" class="w-full h-[600px] object-cover">
+        <img id="main_post" src="./images/main.png" alt="" class="w-full h-[600px] object-cover">
+        <div class="absolute inset-0 bg-black/10">
+
+        </div>
         <div class="absolute inset-0 flex items-center p-5">
             <div class="flex flex-col gap-5">
-                <p class="font-['Playfair_Display'] text-amber-950 text-xl">NEW COLLECTION</p>
-                <p class=" text-4xl md:text-6xl lg:text-7xl">Style That Speaks <br> Before You Do.</p>
-                <div class="">
-                    <p>Timeless design,Premium quality</p>
-                    <p>Made for every version of you</p>
+                <p id="main_highlight" class="font-['Playfair_Display'] text-amber-950 text-xl"></p>
+                <p id="main_name" class=" text-4xl md:text-6xl lg:text-7xl"></p>
+                <div id="main_text" class="">
                 </div>
                 <div class="flex justify-start items-center gap-5">
                     <a href="collections.html">
@@ -240,8 +240,6 @@
         </section>
     </section>
 
-
-
     <!-- collections -->
     <section
         class="flex flex-col md:flex-row justify-center items-center bg-amber-950 w-[90%] min-h-[550px] mx-auto my-20">
@@ -259,8 +257,6 @@
             <img src="./images/ChatGPT Image Jul 11, 2026, 10_46_25 PM.png" class="w-full h-96 object-cover md:h-full">
         </div>
     </section>
-
-
 
     <!-- most wanted -->
     <section class="flex flex-col gap-5 p-5" id="most_wanted">
@@ -352,8 +348,6 @@
         </section>
     </section>
 
-
-
     <!-- newsletter -->
     <section class="bg-[#e3d2c3] flex flex-col justify-center items-center gap-5 w-full h-[500px] p-5">
         <h1 class="text-3xl md:text-6xl font-bold">Join the Lunara Club</h1>
@@ -364,8 +358,6 @@
                 placeholder="Enter your email"><button class="bg-black p-3 text-white">Subscribe</button>
         </div>
     </section>
-
-
 
     <!-- footers -->
     <footer class="bg-amber-950 text-white">
